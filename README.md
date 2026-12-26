@@ -103,18 +103,3 @@ This project demonstrates practical implementation of the following AWS concepts
 - AWS Well-Architected Best Practices
 
 ---
-
-## 🤝 Let's Connect
-
-- 💼 **LinkedIn:** https://www.linkedin.com/in/khushi-nandwani/
-- 💻 **GitHub:** https://github.com/Knandwani07
-- 📬 **Substack:** https://substack.com/@khushinandwani07
-- ✍️ **Dev Community:** https://dev.to/khushi_nandwani07
-- 📝 **Medium:** https://medium.com/@khushinandwanii
-- 🌐 **Portfolio:** https://main.d1n4wt6uo5bfx6.amplifyapp.com/
-
----
-
-⭐ **If you found this project helpful, consider giving it a star!**
-
----
